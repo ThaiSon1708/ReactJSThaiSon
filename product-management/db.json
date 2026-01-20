@@ -1,0 +1,22 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "Phone 12",
+      "price": 19000000,
+      "description": "Iphone 12 mới 100%"
+    },
+    {
+      "id": "2",
+      "title": "Phone 11",
+      "price": 15000000,
+      "description": "Iphone 11 mới 99%"
+    },
+    {
+      "id": "428f",
+      "title": "Iphone 15 Pro Max",
+      "price": "15.000000",
+      "description": "abc\n"
+    }
+  ]
+}
